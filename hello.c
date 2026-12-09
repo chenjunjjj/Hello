@@ -13,9 +13,12 @@
 
 #include <stdio.h>
 
-int main(int argc, char **argv)
+int main(int argc, char *argv[])
 {
-    printf("Hello World1234!\n");
+    printf("hello program version v1.0\n\n");
+    printf("CopyRight (C) LingYun Studio <guowenxue@gmail.com");
+
+    printf("Hello World!\n");
 
     return 0;
 }

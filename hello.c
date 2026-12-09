@@ -18,7 +18,9 @@ int main(int argc, char *argv[])
     printf("hello program version v1.0\n\n");
     printf("CopyRight (C) LingYun Studio <guowenxue@gmail.com");
 
-    printf("Hello!\n");
-
+    for(int i=0;i<7;i++)
+	{
+		printf("Hello world\n");	
+	} 
     return 0;
 }
